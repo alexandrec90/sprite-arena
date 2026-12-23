@@ -4,13 +4,8 @@ version = "0.1.0"
 description = "First-person arena where animated 2.5D sprites wander around, to show them off in motion"
 requires-python = ">=3.12"
 dependencies = [
-  "numpy>=2.0",
   "pydantic-settings>=2.4",
-  "pygame-ce>=2.5",
 ]
-
-[project.scripts]
-sprite-arena = "sprite_arena.game:main"
 
 [project.optional-dependencies]
 # Host-only toolchain. Deliberately NOT installed into the container image — it is

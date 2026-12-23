@@ -55,9 +55,8 @@ unfixable = ["RUF100"]
 # A check's measure script (`checks/<id>.py`, `.claude/rules/local-e2e.md`) reads the
 # real machine by shelling out to `ssh`, `git` or this project's CLI: the same allowances.
 "checks/**/*.py" = ["S603", "S607", "S310"]
-# Tests: asserts (S101), hardcoded test passwords (S105) and seeded random numbers
-# (S311), which the crowd tests use so that a run can be repeated.
-"tests/**/*.py" = ["S101", "S105", "S311"]
+# Tests: asserts (S101) and hardcoded test passwords (S105).
+"tests/**/*.py" = ["S101", "S105"]
 "scripts/hooks/tests/**/*.py" = ["S101", "S105"]
 
 [format]

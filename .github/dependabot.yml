@@ -32,6 +32,18 @@ updates:
           - "minor"
           - "patch"
 
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    assignees:
+      - alexandrec90
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
   # The actions the workflows pin. Majors land as individual PRs, and auto-merge takes
   # each one the gate passes.
   - package-ecosystem: github-actions

@@ -6,6 +6,10 @@ venv/
 *.egg-info/
 .eggs/
 
+# Node. No trailing slash on `node_modules`: a worktree may get it as a symlink.
+node_modules
+dist/
+
 # Tooling caches
 .pytest_cache/
 .ruff_cache/

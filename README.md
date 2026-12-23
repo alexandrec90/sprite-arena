@@ -7,27 +7,31 @@ See [docs/brief.md](docs/brief.md) for how the creatures behave and why.
 ## Play
 
 ```bash
-uv run sprite-arena
+npm ci            # once; needs Node 26
+npm run dev       # then open http://127.0.0.1:5194
 ```
 
 It shows every animated model in the `runs/` folder of a `sprite-bench` checkout beside this
-one.
+one. Set `SPRITE_RUNS` to read them from somewhere else. `npm run build` writes a site to
+`dist/`, models included, that any static host can serve.
 
 | Control | Does |
 | --- | --- |
+| Click | start, and give the game the mouse |
 | W A S D | walk |
-| Mouse, or left and right arrows | look around |
+| Mouse | look around, up and down included |
 | Shift | run |
-| Esc | quit |
+| Esc | let go of the mouse |
 
-| To change | Add |
+| To change | Add to the address |
 | --- | --- |
-| Which models | `--models anim-demon-3,anim-floater` |
-| How many creatures | `--count 30` |
-| Where models come from | `--runs path/to/runs` |
+| How many creatures | `?count=100` (up to 1000) |
+| Which models | `?models=anim-demon-3,anim-floater` |
+| Coarser pixels over the whole picture | `?pixels=3` |
+| Show frame rate and timings | `?stats` |
+| Draw with WebGL2 even where there is WebGPU | `?webgl` |
 
-`python scripts/e2e.py tests/test_game.py` plays the real models without a window and leaves
-a picture in `logs/arena.png`.
+Join several with `&`, as in `?count=100&stats`.
 
 Generated from [devkit](https://github.com/alexandrec90/devkit)'s project
 template. The agent harness in `scripts/hooks/` is vendored from there — see
@@ -49,8 +53,10 @@ runs any shared action here (`--help` names them), with its failure kept under `
 ## Layout
 
 ```text
-sprite_arena/                  application code
-tests/                tests
+src/                     the game (TypeScript), each test beside what it tests
+index.html               the page
+sprite_arena/            Python package the project scripts expect; no game code
+tests/                   tests of the project scripts' setup
 scripts/                 project scripts (Python, each with tests)
 scripts/hooks/           vendored agent harness — edit upstream in devkit
 .devkit.toml      the per-project harness seam (NOT vendored)
