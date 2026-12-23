@@ -2,6 +2,33 @@
 
 First-person arena where animated 2.5D sprites wander around, to show them off in motion
 
+See [docs/brief.md](docs/brief.md) for how the creatures behave and why.
+
+## Play
+
+```bash
+uv run sprite-arena
+```
+
+It shows every animated model in the `runs/` folder of a `sprite-bench` checkout beside this
+one.
+
+| Control | Does |
+| --- | --- |
+| W A S D | walk |
+| Mouse, or left and right arrows | look around |
+| Shift | run |
+| Esc | quit |
+
+| To change | Add |
+| --- | --- |
+| Which models | `--models anim-demon-3,anim-floater` |
+| How many creatures | `--count 30` |
+| Where models come from | `--runs path/to/runs` |
+
+`python scripts/e2e.py tests/test_game.py` plays the real models without a window and leaves
+a picture in `logs/arena.png`.
+
 Generated from [devkit](https://github.com/alexandrec90/devkit)'s project
 template. The agent harness in `scripts/hooks/` is vendored from there — see
 `CLAUDE.md`, "Vendored agent harness".

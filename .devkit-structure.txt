@@ -16,8 +16,16 @@
 #
 # Regenerate only when adopting the gate: python scripts/hooks/structure_check.py --seed
 dependency::pyproject.toml::mypy = 1
+dependency::pyproject.toml::numpy = 1
 dependency::pyproject.toml::pre-commit = 1
 dependency::pyproject.toml::pydantic-settings = 1
+dependency::pyproject.toml::pygame-ce = 1
 dependency::pyproject.toml::pytest = 1
 dependency::pyproject.toml::pytest-cov = 1
 dependency::pyproject.toml::ruff = 1
+
+# --- recorded growth ------------------------------------------------
+
+# 2026-12-23  recorded: numpy casts the floor and pygame-ce provides the window, input and sprite drawing
+#   dependency::pyproject.toml::numpy -> 1
+#   dependency::pyproject.toml::pygame-ce -> 1

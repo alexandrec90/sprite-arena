@@ -7,6 +7,8 @@ First-person arena where animated 2.5D sprites wander around, to show them off i
 | Layer | Choice |
 | --- | --- |
 | Language | Python 3.12 |
+| Window, input, sprites | pygame-ce |
+| Floor | numpy |
 | Tests | pytest |
 | Lint | ruff |
 

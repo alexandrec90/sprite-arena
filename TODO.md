@@ -13,9 +13,11 @@ because guessing them wrong is worse than leaving them blank.
 
 ## First real work
 
-- [ ] Replace the placeholder in `sprite_arena/` with something that does the job
-- [ ] Delete `tests/test_smoke.py` once real tests exist
+See the open questions in `docs/brief.md`.
 
 ## Archive
 
 <!-- Completed items move here. -->
+
+- [x] Replace the placeholder in `sprite_arena/` with something that does the job
+- [x] Delete `tests/test_smoke.py` once real tests exist
