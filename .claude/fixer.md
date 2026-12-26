@@ -49,7 +49,8 @@ peer (`ssh <peer>`, then `ssh <this PC's hostname, lower-cased>`: no PC's fleet 
 `~/.ssh/config` lists itself, and every peer's names it that way). That hop can land in
 Windows PowerShell 5, which refuses `&&` and mangles quoting nested through two hops: put
 the commands in a `.ps1` on that PC and run it with
-`powershell -NoProfile -ExecutionPolicy Bypass -File <path>`. A setting or secret another PC already has is copied
+`powershell -NoProfile -ExecutionPolicy Bypass -File <path>`, never `pwsh`, which an SSH
+login may be unable to start. A setting or secret another PC already has is copied
 over SSH, never printed. A step written for "a person" anywhere else -- an install, an
 environment variable, an `rmdir`, a reboot, a disabled job -- is yours to take; the pass
 shows the owner only the four kinds above (`harness_triage.PERSON_ONLY`).
@@ -123,7 +124,9 @@ did not need to:
   and nothing short of merging it turns yours green. Merging is not a fixer's, and it is
   none of the three blockers either: write `logs/fix-blocked.md` with a line
   `Waits on: https://github.com/<owner>/<repo>/pull/<n>`, and the pass holds this
-  problem until that PR closes, then sends the next fixer.
+  problem until that PR closes, then sends the next fixer. A fix already merged in devkit
+  that no devkit release carries yet is the same wait: name that devkit PR, and the pass
+  holds this until a release has it.
 - **Is it an outage at a site this repository reads?** The same line, with the https URL
   that has to answer: `Waits on: https://<site>/<path>`. The pass holds the problem until
   a GET of it returns a body, then re-runs the red run. Check first that the site is what
