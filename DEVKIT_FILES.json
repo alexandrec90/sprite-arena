@@ -13,6 +13,7 @@
     ".claude/skills/create-dashboard/SKILL.md": "7f9718ea8c822597fe610fdbc6cbf636c5ce0a1d835b006c2d44a6a7eb00f56b",
     ".claude/skills/go-nuts/SKILL.md": "594b0996b7cb2c7558415e32e7a96ee81bd07f6486c0ba924d86cb05ca9f2743",
     ".claude/skills/land/SKILL.md": "06556408fe21e8a38bb643bbca466a231daba5d694f1966259b986b244403a21",
+    ".claude/skills/show/SKILL.md": "8d4cece2c8d43ebb119e386fe0dde93f2a32c7417445f558505a55061a1b11aa",
     ".github/workflows/dependabot-automerge.yml": "3a8bb1e3398be72e68cdb64723c6e58fb268dccdd4cfee4af07ff6921ceb18bc",
     ".github/workflows/scheduled-failure-issue.yml": "6edc92ce928331be15258d8eba23db31f86a34be1a67cc2c3f9c4e0ea483fa94",
     "scripts/devkit_manifest.py": "202918a3dfd8d19fd8b5c76d4a9e25860062dce650d1d0614cda39d458d5d481",
@@ -103,7 +104,9 @@
     "scripts/sync-codex-hooks.py": "6ab071f00922cef0a62bacd2b98583cdb49dd532b1046048b3bca74442d6feb8",
     "scripts/sync-devkit.py": "2aedf07b8c819448cfc1fb6d2748f37ce65ef85ab668b470a5ecbdb809f7ce09",
     "scripts/task_branch.py": "5860c09a478c96c18e9f1f508c4f10a3e9f9963b473ff56f9b799801ce1ef80d",
-    "scripts/tidy-main.py": "ca50160ab62d12868dd208336fc951b30d9328b52e37b9b4603e0df963eec64c"
+    "scripts/tidy-main.py": "ca50160ab62d12868dd208336fc951b30d9328b52e37b9b4603e0df963eec64c",
+    "src/worktreePort.test.ts": "dcbc258ca047cdcc9a6cab6f4041289dbadf0659e67c3746d3f759e49c659d0e",
+    "src/worktreePort.ts": "f32604ebdbe9e6e250f47b97471b62a9cc9deee7690578939968d234f9762e7c"
   },
   "version": 1
 }

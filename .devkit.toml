@@ -117,8 +117,18 @@ head_bytes = 2000
 [db]
 enabled = false
 
+# The game itself: TypeScript at the root, tested by vitest.
 [frontend]
-enabled = false
+enabled = true
+dir = "."
+src = "src/"
+skin = "src/"
+test_cmd = ["run", "test"]
+typecheck_cmd = ["run", "typecheck"]
+
+# `vite.config.ts` imports it, and sits outside every tree the orphan rule scans.
+[structure]
+entrypoints = ["src/model-files.ts"]
 
 [desktop]
 enabled = false

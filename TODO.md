@@ -13,8 +13,7 @@ because guessing them wrong is worse than leaving them blank.
 
 ## First real work
 
-- [ ] Replace the placeholder in `sprite_arena/` with something that does the job
-- [ ] Delete `tests/test_smoke.py` once real tests exist
+- [ ] Make collisions cheaper if a crowd of 500 is ever wanted (`docs/brief.md`, "Speed")
 
 ## Archive
 
