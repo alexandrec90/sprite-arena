@@ -17,14 +17,14 @@ app = "sprite_arena/"
 tests = "tests/"
 unit_tests = "tests"
 
-# The interpreter this project is pinned to — the same version `pyproject.toml`'s
-# `requires-python`, mypy and ruff's `target-version` carry. A lockfile pins the
-# packages but never the interpreter, so `worktree.py provision` built an ephemeral
-# box's .venv from whatever Python happened to run it — the workstation default,
-# which is a newer release than this on most machines. Keep this in step when you
-# move the version elsewhere.
+# The interpreter this project runs on — the same version every `python-version` in
+# `.github/` carries, which `tests/test_python_pin.py` holds them to. Not the floor:
+# `pyproject.toml`'s `requires-python`, mypy's `python_version` and ruff's
+# `target-version` say the oldest Python the code supports, and stay behind this. A
+# lockfile pins the packages but never the interpreter, so without this a .venv is
+# built from whatever Python happened to run `worktree.py provision`.
 [python]
-version = "3.12"
+version = "3.14"
 
 # How a finished session's work reaches the default branch. `direct` merges first: a PR
 # from `/land` (or Claude Code's built-in `/ship`) merges as soon as it opens, no hook

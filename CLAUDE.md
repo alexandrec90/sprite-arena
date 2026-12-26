@@ -10,7 +10,7 @@ First-person arena where animated 2.5D sprites wander around, to show them off i
 | Drawing | Three.js `WebGPURenderer`; shaders in TSL only, so they also run on the WebGL2 fallback |
 | Physics | Rapier (`rapier3d-compat`), used only through `src/physics.ts` |
 | Tests | Vitest for the game, pytest for the harness |
-| Project scripts | Python 3.12, linted by ruff |
+| Project scripts | Python 3.14, linted by ruff |
 
 Why each was chosen, and the traps in Rapier's character controller: `docs/brief.md`.
 
